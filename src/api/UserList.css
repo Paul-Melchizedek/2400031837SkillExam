@@ -1,0 +1,67 @@
+/* src/api/UserList.css */
+
+/* Overall container */
+.user-container {
+  padding: 40px;
+  background: linear-gradient(135deg, #f7f9fc, #e9efff);
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Title */
+.title {
+  text-align: center;
+  color: #333;
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+}
+
+/* Grid layout */
+.user-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Card styling */
+.user-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 25px;
+  transition: all 0.3s ease;
+}
+
+.user-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Text inside cards */
+.user-card h3 {
+  color: #007bff;
+  margin-bottom: 10px;
+}
+
+.user-card p {
+  color: #555;
+  margin: 5px 0;
+}
+
+/* Loading and Error states */
+.loading {
+  text-align: center;
+  color: #007bff;
+  font-size: 1.3rem;
+  margin-top: 50px;
+}
+
+.error {
+  text-align: center;
+  color: red;
+  font-size: 1.2rem;
+  margin-top: 50px;
+}
